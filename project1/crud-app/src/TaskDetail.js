@@ -37,3 +37,5 @@ const TaskDetail = ({ taskId }) => {
 };
 
 export default TaskDetail;
+
+//i modifed like same as server.js
